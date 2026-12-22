@@ -1,0 +1,60 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A thump, as something set down on a padded table: a sine whose
+  # frequency falls from +pitch+ by +drop+ of it, the fall gliding in as
+  # <tt>1 - e ** (-time / glide)</tt>, multiplied by its fall, then by its
+  # rise over +attack+ seconds.
+  class Thump < Data
+    # A thump of +length+ seconds.
+    def self.new: (pitch: Float, drop: Float, glide: Float, fall: Float, attack: Float, length: Float) -> instance
+
+    # The frequency it starts at, in hertz.
+    attr_reader pitch: Float
+
+    # How much of +pitch+ it falls by, from 0 to 1.
+    attr_reader drop: Float
+
+    # How long the pitch takes to fall by 1 - 1/e of the drop, in seconds.
+    attr_reader glide: Float
+
+    # How long the thump takes to fall to 1/e, in seconds.
+    attr_reader fall: Float
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # Renders the thump in +take+.
+    def voice: (Take take) -> Voice
+
+    # The frequency at +time+, in hertz.
+    def frequency: (Float time) -> Float
+
+    # +level+, the sine at +time+, times the fall, then the rise.
+    def shape: (Float level, Float time) -> Float
+
+    private def dropped: (Float time) -> Float
+  end
+
+  # The levels of a Thump, its phase stepped by its frequency at each
+  # sample.
+  class Thumping
+    # The levels of +thump+, rendered in +take+.
+    def initialize: (Thump thump, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0.
+    def call: (Integer index) -> Float
+
+    private def step: (Float time) -> Float
+
+    @thump: Thump
+
+    @take: Take
+
+    @phase: Float
+  end
+end

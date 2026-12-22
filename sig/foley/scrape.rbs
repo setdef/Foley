@@ -1,0 +1,55 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A blade drawn: noise through a +band+ filter that rises by +span+
+  # hertz over the scrape, moved every +every+ samples, under a swell of
+  # <tt>sin(PI * time / length)</tt>.
+  class Scrape < Data
+    # A scrape of +length+ seconds.
+    def self.new: (band: Filter, span: Float, every: Integer, length: Float) -> instance
+
+    # The filter, at the pitch it starts from.
+    attr_reader band: Filter
+
+    # How far the filter rises, in hertz.
+    attr_reader span: Float
+
+    # How many samples apart the filter moves.
+    attr_reader every: Integer
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # Renders the scrape in +take+.
+    def voice: (Take take) -> Voice
+
+    # The filter's pitch at +time+.
+    def pitch: (Float time) -> Float
+
+    # Whether the filter moves at the sample +index+.
+    def due?: (Integer index) -> bool
+
+    # The swell at +time+.
+    def swell: (Float time) -> Float
+
+    private def swept: (Float time) -> Float
+  end
+
+  # The levels of a Scrape.
+  class Scraping
+    # The levels of +scrape+, rendered in +take+.
+    def initialize: (Scrape scrape, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0.
+    def call: (Integer index) -> Float
+
+    private def retune: (Float time) -> Gains
+
+    @scrape: Scrape
+
+    @take: Take
+
+    @filter: Biquad
+  end
+end

@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A running filter: it remembers its last two inputs and outputs, and
+  # gives each output as
+  # <tt>b0 * x + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2</tt>, in that order.
+  class Biquad
+    # A running +filter+ at +rate+ samples a second.
+    def initialize: (Filter filter, Integer rate) -> void
+
+    # Moves the filter to +pitch+ hertz, at +rate+ samples a second, and
+    # keeps what it remembers.
+    def retune: (Float pitch, Integer rate) -> Gains
+
+    # Filters +input+, the next level, and gives the output.
+    def call: (Float input) -> Float
+
+    private def response: (Float input) -> Float
+
+    private def fed: (Float input) -> Float
+
+    private def current: (Float input) -> Float
+
+    private def prior: (Integer tap) -> Float
+
+    private def forward: (Integer tap) -> Float
+
+    private def echo: (Integer tap) -> Float
+
+    @filter: Filter
+
+    @gains: Gains
+
+    @inputs: Array[Float]
+
+    @outputs: Array[Float]
+  end
+end

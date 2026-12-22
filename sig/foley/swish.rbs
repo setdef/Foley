@@ -1,0 +1,57 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A card thrown through the air: noise through a +band+ filter swept up
+  # from its pitch by +span+ hertz times the progress to the power
+  # +curve+, under a swell of <tt>sin(PI * progress) ** 2</tt>. The filter
+  # moves at every sample.
+  class Swish < Data
+    # The swell at +progress+, from 0 to 1 through the swish.
+    def self.swell: (Float progress) -> Float
+
+    # A swish of +length+ seconds.
+    def self.new: (band: Filter, span: Float, curve: Float, length: Float) -> instance
+
+    # The filter, at the pitch it starts from.
+    attr_reader band: Filter
+
+    # How far the filter rises, in hertz.
+    attr_reader span: Float
+
+    # The power of the progress the rise follows.
+    attr_reader curve: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # Renders the swish in +take+.
+    def voice: (Take take) -> Voice
+
+    # The filter's pitch at +progress+, from 0 to 1.
+    def pitch: (Float progress) -> Float
+
+    private def swept: (Float progress) -> Float
+  end
+
+  # The levels of a Swish.
+  class Swishing
+    # The levels of +swish+, rendered in +take+.
+    def initialize: (Swish swish, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0.
+    def call: (Integer index) -> Float
+
+    private def swished: (Float progress) -> Float
+
+    private def filtered: () -> Float
+
+    @swish: Swish
+
+    @take: Take
+
+    @size: Integer
+
+    @filter: Biquad
+  end
+end

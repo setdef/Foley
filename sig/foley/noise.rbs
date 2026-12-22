@@ -1,0 +1,29 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # White noise: a take's Take#noise, draw by draw.
+  class WhiteNoise
+    # Noise drawn from +take+.
+    def initialize: (Take take) -> void
+
+    # The next draw, from -1 up to 1.
+    def next: () -> Float
+
+    @take: Take
+  end
+
+  # Hiss: white noise with its lows taken out, each draw minus the one
+  # before it.
+  class Hiss
+    # Hiss drawn from +take+.
+    def initialize: (Take take) -> void
+
+    # The next draw minus the one before it (0 before the first).
+    def next: () -> Float
+
+    @take: Take
+
+    @previous: Float
+  end
+end

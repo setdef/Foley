@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Mastering for a mix: a fade in over +fade_in+ seconds and out over the
+  # last +fade_out+, and a soft clip, <tt>tanh</tt> of each level driven by
+  # +drive+. Clip#mastered applies it.
+  class Master < Data
+    # A master with these fades and drive.
+    def self.new: (fade_in: Float, fade_out: Float, drive: Float) -> instance
+
+    # How long the fade in takes, in seconds.
+    attr_reader fade_in: Float
+
+    # How long the fade out takes, in seconds.
+    attr_reader fade_out: Float
+
+    # The factor each level is driven by before the soft clip.
+    attr_reader drive: Float
+  end
+
+  # A Master applied to a clip of a given size at a given rate.
+  class Mastering
+    # +master+ for a clip of +size+ samples at +rate+ samples a second.
+    def initialize: (Master master, Integer rate, Integer size) -> void
+
+    # +level+, the one at +index+, mastered:
+    # <tt>tanh(level * fade_in * fade_out * drive)</tt>, multiplied in that
+    # order.
+    def call: (Float level, Integer index) -> Float
+
+    private def rising: (Integer index) -> Float
+
+    private def falling: (Integer index) -> Float
+
+    @drive: Float
+
+    @fade_in: Float
+
+    @fade_out: Float
+
+    @size: Integer
+  end
+end

@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # One partial of a sound: a frequency, as a ratio to the sound's pitch,
+  # and how loud it is.
+  class Partial < Data
+    # A partial at +ratio+ times the pitch, at +level+.
+    def self.new: (Float ratio, Float level) -> instance
+                | (ratio: Float, level: Float) -> instance
+
+    # The frequency, as a ratio to the pitch.
+    attr_reader ratio: Float
+
+    # How loud it is.
+    attr_reader level: Float
+
+    # The partial as an overtone of +pitch+ at +time+:
+    # <tt>level * sin(ratio * TURN * pitch * time)</tt>.
+    def overtone: (Float pitch, Float time) -> Float
+  end
+end

@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Samples, recorded: a sound that plays back the levels it holds, and
+  # makes copies of itself louder, quieter, or faded out.
+  class Clip < Data
+    # Renders +sound+ whole in +take+, each level times +gain+.
+    def self.record: (_Sound sound, Take take, ?gain: Float) -> Clip
+
+    # +clips+ mixed into one long enough to hold them all, each from its
+    # sample in +at+, or all from the start.
+    def self.mix: (Take take, Array[Clip] clips, ?at: Array[Integer]) -> Clip
+
+    # A clip of +levels+.
+    def self.new: (Array[Float] levels) -> instance
+                | (levels: Array[Float]) -> instance
+
+    # The samples, each a level, by convention from -1 to 1.
+    attr_reader levels: Array[Float]
+
+    # The number of samples.
+    def size: () -> Integer
+
+    # Plays back #levels.
+    def voice: (*untyped) -> Voice
+
+    # The largest level, ignoring sign; 0.0 for a clip with no samples.
+    def loudest: () -> Float
+
+    # A copy with each level times +factor+.
+    def scaled: (Float factor) -> Clip
+
+    # A copy whose loudest level is +peak+: each level as
+    # <tt>level * peak / loudest</tt>. A silent clip stays as it is.
+    # (#scaled by <tt>peak / loudest</tt> rounds differently.)
+    def normalized: (Float peak) -> Clip
+
+    # A copy that fades linearly to silence over its last +seconds+, or
+    # over all of it when it is shorter, so that nothing still sounding is
+    # cut off with a click.
+    def faded: (Take take, Float seconds) -> Clip
+
+    # A copy mastered by +master+, at the take's rate.
+    def mastered: (Master master, Take take) -> Clip
+
+    # A copy with each level replaced by what +change+ gives for the level
+    # and its index.
+    def map: (^(Float, Integer) -> Float | Mastering | Fade | Stretch change) -> Clip
+  end
+end

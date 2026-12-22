@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A linear fade to silence over the last samples of a clip.
+  class Fade
+    # A fade over the last +samples+ of +size+, or over all of them when
+    # +samples+ is more.
+    def initialize: (Integer size, Integer samples) -> void
+
+    # +level+, the one at +index+, faded: in the fade,
+    # <tt>level * (size - index) / samples</tt>.
+    def call: (Float level, Integer index) -> Float
+
+    @size: Integer
+
+    @span: Float
+  end
+end

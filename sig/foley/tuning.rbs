@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # The cookbook's arithmetic for one filter at one rate.
+  class Tuning
+    # The filter's angle a sample, in radians.
+    def self.angle: (Float pitch, Integer rate) -> Float
+
+    # The cookbook's alpha: the sine of +angle+ over twice +sharpness+, the q.
+    def self.width: (Float angle, Float sharpness) -> Float
+
+    # Half +edge+, +edge+ times +sign+, and half +edge+ again.
+    def self.edges: (Float edge, Float sign) -> Array[Float]
+
+    # +pitch+, held between 20 Hz and 100 Hz below half +rate+.
+    def self.audible: (Float pitch, Integer rate) -> (Float | Integer)
+
+    # The tuning of +filter+ at +rate+.
+    def initialize: (Filter filter, Integer rate) -> void
+
+    # The gains of a filter of +kind+, each divided by the cookbook's a0.
+    def gains: (Symbol kind) -> Gains
+
+    # A lowpass's numerators.
+    def lowpass: () -> Array[Float]
+
+    # A highpass's numerators.
+    def highpass: () -> Array[Float]
+
+    # A bandpass's numerators.
+    def bandpass: () -> Array[Float]
+
+    private def forward: (Symbol kind) -> Array[Float]
+
+    private def backward: () -> Array[Float]
+
+    @cos: Float
+
+    @alpha: Float
+
+    @scale: Float
+  end
+end

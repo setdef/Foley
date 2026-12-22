@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A tone: a waveform gliding from one frequency to another, rising over
+  # an attack and then dying away along a curve that lands softly at zero,
+  # so that nothing clicks.
+  #
+  # The glide is exponential, so the pitch moves by the same interval in
+  # each moment. The envelope rises linearly over the attack, then falls as
+  # the square of the share of the tone still to come.
+  class Tone < Data
+    # The shape of each waveform but noise, as a level from its phase, from
+    # 0 up to 1: a sine; a triangle from -1 through 1 and back; and a square
+    # at 0.6, then -0.6.
+    SHAPES: Hash[Symbol, ^(Float) -> Float]
+
+    # A tone of +wave+ (+:sine+, +:triangle+, +:square+, or +:noise+, which
+    # draws each level from -1 to 1 inclusive from the take), gliding from
+    # +from+ to +to+ hertz over +length+ seconds, and rising over +attack+
+    # seconds.
+    def self.new: (wave: Symbol, from: Float, to: Float, length: Float, attack: Float) -> instance
+
+    # The waveform.
+    attr_reader wave: Symbol
+
+    # The frequency at the start, in hertz.
+    attr_reader from: Float
+
+    # The frequency at the end, in hertz.
+    attr_reader to: Float
+
+    # How long it lasts, in seconds: as many whole samples as fit.
+    attr_reader length: Float
+
+    # How long it takes to rise to its loudest, in seconds.
+    attr_reader attack: Float
+
+    # Renders the tone in +take+. Raises KeyError for a wave it doesn't
+    # know.
+    def voice: (Take take) -> Voice
+
+    private def source: (Take take, Integer size) -> (Oscillator | Noise)
+
+    private def noise?: () -> bool
+
+    private def oscillator: (Integer rate, Integer size) -> Oscillator
+
+    private def envelope: (Take take, Integer size) -> Envelope
+
+    # A tone's level at each sample: its source's next level times the
+    # envelope there.
+    class Player
+      # A player of +source+, shaped by +envelope+.
+      def initialize: (Oscillator | Noise source, Envelope envelope) -> void
+
+      # The level at the sample +index+; each index in turn, from 0.
+      def call: (Integer index) -> Float
+
+      @source: Oscillator | Noise
+
+      @envelope: Envelope
+    end
+
+    # The step a tone's phase takes at each sample as its frequency glides.
+    class Glide
+      # The glide of +tone+ over +size+ samples at +rate+ samples a second.
+      def initialize: (Tone tone, Integer rate, Integer size) -> void
+
+      # The share of a cycle the phase moves at the sample +index+: the
+      # frequency there over the rate.
+      def step: (Integer index) -> Float
+
+      @from: Float
+
+      @rate: Integer
+
+      @per_sample: Float
+    end
+
+    # A waveform's level at each sample in turn, as its phase steps along
+    # a glide.
+    class Oscillator
+      # An oscillator of +shape+, from SHAPES, stepping along +glide+.
+      def initialize: (^(Float) -> Float shape, Glide glide) -> void
+
+      # Steps the phase, and gives the level at the next sample.
+      def next: () -> Float
+
+      @shape: ^(Float) -> Float
+
+      @glide: Glide
+
+      @phase: Float
+
+      @index: Integer
+    end
+
+    # Noise from a stream of random numbers.
+    class Noise
+      # Noise drawn from +random+.
+      def initialize: (Random random) -> void
+
+      # The next level, from -1 to 1 inclusive.
+      def next: () -> Float
+
+      @random: Random
+    end
+
+    # How loud a tone is at each sample, from 0 to 1.
+    class Envelope
+      # An envelope that rises over +attack+ samples, a Float, and falls to
+      # silence at the end of +size+.
+      def initialize: (Float attack, Integer size) -> void
+
+      # The level at the sample +index+.
+      def at: (Integer index) -> Float
+
+      private def falling: (Integer index) -> Float
+
+      @attack: Float
+
+      @size: Integer
+    end
+  end
+end

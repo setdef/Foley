@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Sounds made from scratch, in pure Ruby: instruments that turn a
+# description into samples, tracks that mix them, and the WAVE files that
+# hold the result. Every random choice comes from one seeded stream, a
+# Take, so the same description and seed always give the same samples.
+#
+# Foley makes and mixes sounds; it doesn't decide when they play. A caller
+# places each sound at a sample, which Take#round, Take#floor, and
+# Take#ceil find for a time in seconds.
+module Foley
+  # The frequency of the MIDI note +note+, in hertz, at 440 Hz for A4
+  # (note 69): <tt>440.0 * 2 ** ((note - 69) / 12.0)</tt>.
+  def self.hertz: (Integer | Float note) -> Float
+
+  # Anything that gives a level for a sample's index when called, such as
+  # a lambda.
+  interface _Level
+    # The level at the sample +index+.
+    def call: (Integer index) -> Float
+  end
+
+  # Anything that makes samples: it answers +voice+ with a Voice, as an
+  # instrument or a Clip does. Making the voice draws nothing from the
+  # take; each level the voice gives may.
+  interface _Sound
+    # A voice that renders the sound in +take+.
+    def voice: (Take take) -> Voice
+  end
+end

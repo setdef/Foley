@@ -1,0 +1,73 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Cards sliding on cloth: noise through a +band+ filter, with a little
+  # +sheen+ through a second, made rough by a third, +grain+, that sways
+  # slowly; all under a swell that rises and falls over the slide. Each
+  # sample draws the grain's noise, then the band's, then the sheen's:
+  # <tt>(band + sheen * shimmer) * swell * (1 + grain * roughness)</tt>.
+  class Slide < Data
+    # The swell at +progress+, from 0 to 1 through the slide:
+    # <tt>sin(PI * progress ** 0.6) ** 1.5</tt>.
+    def self.swell: (Float progress) -> Float
+
+    # A slide of +length+ seconds.
+    def self.new: (band: Filter, sheen: Filter, grain: Filter, shimmer: Float, roughness: Float, length: Float) -> instance
+
+    # The filter of the main noise.
+    attr_reader band: Filter
+
+    # The filter of the sheen.
+    attr_reader sheen: Filter
+
+    # The filter of the noise that makes it rough.
+    attr_reader grain: Filter
+
+    # How loud the sheen is.
+    attr_reader shimmer: Float
+
+    # How much the grain roughens it.
+    attr_reader roughness: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # Renders the slide in +take+.
+    def voice: (Take take) -> Voice
+
+    # The grain's, the band's, and the sheen's filters, running at +rate+.
+    def filters: (Integer rate) -> Array[Biquad]
+
+    # The roughness from +grained+, the grain's filtered noise.
+    def rough: (Float grained) -> Float
+
+    # The band's and the sheen's filtered noise, together.
+    def blend: (Float banded, Float sheened) -> Float
+  end
+
+  # The levels of a Slide.
+  class Sliding
+    # The levels of +slide+, rendered in +take+.
+    def initialize: (Slide slide, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0.
+    def call: (Integer index) -> Float
+
+    private def textured: (Float swell) -> Float
+
+    private def rubbed: (Float swell, Float rough) -> Float
+
+    private def blended: () -> Float
+
+    private def drawn: (Integer filter) -> Float
+
+    @slide: Slide
+
+    @take: Take
+
+    @size: Integer
+
+    @filters: Array[Biquad]
+  end
+end

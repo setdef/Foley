@@ -1,0 +1,43 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Clips mixed at their offsets into one that holds them all.
+  class Mixdown
+    # A mix of +clips+, each from the sample at the same index of
+    # +offsets+, rendered in +take+.
+    def initialize: (Take take, Array[Clip] clips, Array[Integer] offsets) -> void
+
+    # The mix, as one clip.
+    def clip: () -> Clip
+
+    private def mixed: () -> Track
+
+    private def reach: () -> Integer
+
+    private def placed: () -> Array[[Clip, Integer]]
+
+    @take: Take
+
+    @clips: Array[Clip]
+
+    @offsets: Array[Integer]
+  end
+
+  # A change to a clip that multiplies each level by +peak+, then divides
+  # it by +most+.
+  class Stretch < Data
+    # A change by +peak+ over +most+.
+    def self.new: (Float peak, Float most) -> instance
+                | (peak: Float, most: Float) -> instance
+
+    # What each level is multiplied by.
+    attr_reader peak: Float
+
+    # What each level is then divided by.
+    attr_reader most: Float
+
+    # +level+, changed.
+    def call: (Float level, *untyped) -> Float
+  end
+end

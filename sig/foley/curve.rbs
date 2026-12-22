@@ -1,0 +1,29 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # The shapes the instruments are built from, each a function of a time in
+  # seconds. Each multiplies and divides in the order its formula gives, so
+  # that an instrument built from them rounds as the code it came from.
+  module Curve
+    # A full turn, 2 * PI radians.
+    TURN: Float
+
+    # A sine wave at +pitch+ hertz, or at +multiple+ times it, at +time+:
+    # <tt>sin(multiple * TURN * pitch * time)</tt>.
+    def self.sine: (Float pitch, Float time, ?Float multiple) -> Float
+
+    # A linear rise from 0 to 1 over +attack+ seconds, then 1.
+    def self.rise: (Float time, Float attack) -> Float
+
+    # Exponential decay at +rate+ a second: <tt>e ** (-time * rate)</tt>.
+    def self.decay: (Float time, Float rate) -> Float
+
+    # Exponential fall to 1/e in +tau+ seconds: <tt>e ** (-time / tau)</tt>.
+    def self.fall: (Float time, Float tau) -> Float
+
+    # 1 until +over+ seconds before +length+, then a linear fall to 0 at
+    # +length+.
+    def self.release: (Float time, Float length, Float over) -> Float
+  end
+end

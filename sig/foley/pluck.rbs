@@ -1,0 +1,37 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A plucked string: a sine at +pitch+ and one overtone, multiplied by its
+  # decay at +decay+ a second, then by its rise over +attack+ seconds.
+  class Pluck < Data
+    include Timed
+
+    # A pluck of +length+ seconds.
+    def self.new: (pitch: Float, overtone: Partial, decay: Float, attack: Float, length: Float) -> instance
+
+    # The frequency, in hertz.
+    attr_reader pitch: Float
+
+    # The overtone over the sine.
+    attr_reader overtone: Partial
+
+    # How fast it dies away, a second.
+    attr_reader decay: Float
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # The level at +time+.
+    def level: (Float time) -> Float
+
+    private def tone: (Float time) -> Float
+
+    private def dying: (Float time) -> Float
+
+    private def rising: (Float time) -> Float
+  end
+end

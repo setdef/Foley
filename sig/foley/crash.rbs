@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A crash cymbal: hiss under one envelope that dies away at +decay+ a
+  # second, rises over +attack+ seconds, and falls to silence over the last
+  # +release+ seconds, multiplied in that order.
+  class Crash < Data
+    include Noisy
+
+    # A crash of +length+ seconds.
+    def self.new: (decay: Float, attack: Float, release: Float, length: Float) -> instance
+
+    # How fast it dies away, a second.
+    attr_reader decay: Float
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it takes to fall silent at the end, in seconds.
+    attr_reader release: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # The level at +time+, given +drawn+, the hiss there.
+    def level: (Float time, Float drawn) -> Float
+
+    # Hiss.
+    def source: () -> singleton(Hiss)
+
+    private def envelope: (Float time) -> Float
+
+    private def dying: (Float time) -> Float
+
+    private def rising: (Float time) -> Float
+
+    private def ending: (Float time) -> Float
+  end
+end

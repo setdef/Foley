@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A mix of a fixed length, in one channel or two, to which sounds are
+  # added at a sample. A sound that runs past the end is cut off there,
+  # and nothing past the end is rendered.
+  class Track
+    # A silent track +size+ samples long, in +channels+ channels (1, mono,
+    # or 2, stereo), whose sounds render in +take+.
+    def initialize: (Take take, size: Integer, ?channels: Integer) -> void
+
+    # Renders +sound+ and adds it from the sample +at+ on, through
+    # +fader+. Returns the track.
+    def add: (_Sound sound, at: Integer, ?fader: Fader) -> Track
+
+    # Each channel's samples, as a clip: the left first, in stereo.
+    def clips: () -> Array[Clip]
+
+    private def rendered: (_Sound sound, Integer at) -> Array[Float]
+
+    @take: Take
+
+    @channels: Array[Channel]
+  end
+end

@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A bell, or a chime: partials at a bell's inharmonic ratios to +pitch+,
+  # summed, the higher dying faster, under a rise over +attack+ seconds.
+  # Each partial dies away as <tt>e ** (-time * (damping + ratio) /
+  # decay)</tt>, so +damping+ makes every partial die faster.
+  class Bell < Data
+    # A bell of +length+ seconds.
+    def self.new: (pitch: Float, partials: Array[Partial], decay: Float, damping: Float, attack: Float, length: Float) -> instance
+
+    # The frequency, in hertz.
+    attr_reader pitch: Float
+
+    # The partials.
+    attr_reader partials: Array[Partial]
+
+    # How long the partials ring, in seconds: the larger, the longer.
+    attr_reader decay: Float
+
+    # How much faster than its ratio alone each partial dies away.
+    attr_reader damping: Float
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it lasts, in seconds: the nearest number of samples.
+    attr_reader length: Float
+
+    # Renders the bell in +take+.
+    def voice: (Take take) -> Voice
+
+    # A Ringer for each partial.
+    def ringers: () -> Array[Ringer]
+
+    private def ringer: (Float ratio, Float loudness) -> Ringer
+
+    private def turns: (Float ratio) -> Float
+  end
+
+  # A bell's levels, at each sample.
+  class Ringing
+    # The levels of +bell+, rendered in +take+.
+    def initialize: (Bell bell, Take take) -> void
+
+    # The level at the sample +index+.
+    def call: (Integer index) -> Float
+
+    @ringers: Array[Ringer]
+
+    @attack: Float
+
+    @take: Take
+  end
+
+  # One partial of a bell, ready to ring.
+  class Ringer < Data
+    # A partial of +turns+ radians a second, at +loudness+, dying away as
+    # <tt>e ** (-time * damping / decay)</tt>.
+    def self.new: (Float turns, Float loudness, Float damping, Float decay) -> instance
+
+    # Radians a second.
+    attr_reader turns: Float
+
+    # How loud it is.
+    attr_reader loudness: Float
+
+    # The partial's share of the bell's damping plus its ratio.
+    attr_reader damping: Float
+
+    # The bell's decay.
+    attr_reader decay: Float
+
+    # The level at +time+.
+    def at: (Float time) -> Float
+
+    private def sounding: (Float time) -> Float
+
+    private def dying: (Float time) -> Float
+
+    private def fading: (Float time) -> Float
+  end
+end

@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A kick drum: a sine that falls from <tt>pitch + sweep</tt> hertz toward
+  # +pitch+, the sweep dying away at +snap+ a second, and the whole dying
+  # away at +decay+ a second.
+  class Kick < Data
+    include Timed
+
+    # A kick of +length+ seconds.
+    def self.new: (pitch: Float, sweep: Float, snap: Float, decay: Float, length: Float) -> instance
+
+    # The frequency it falls to, in hertz.
+    attr_reader pitch: Float
+
+    # How far above +pitch+ it starts, in hertz.
+    attr_reader sweep: Float
+
+    # How fast the sweep dies away, a second.
+    attr_reader snap: Float
+
+    # How fast the kick dies away, a second.
+    attr_reader decay: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # The level at +time+.
+    def level: (Float time) -> Float
+
+    private def cycles: (Float time) -> Float
+
+    private def drop: (Float time) -> Float
+
+    private def depth: () -> Float
+  end
+end

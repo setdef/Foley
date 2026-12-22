@@ -1,0 +1,69 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Struck metal: partials at +partials+' ratios to +pitch+, each a pair of
+  # sines +beat+ hertz and its index apart, so that it shimmers, and each
+  # falling to 1/e in +ring+ seconds over <tt>1 + index * spread</tt>, so
+  # that the higher die faster; all under a rise over +attack+ seconds.
+  class Metal < Data
+    include Timed
+
+    # Metal ringing for +length+ seconds.
+    def self.new: (pitch: Float, partials: Array[Partial], ring: Float, beat: Float, spread: Float, attack: Float, length: Float) -> instance
+
+    # The frequency of the ratio 1, in hertz.
+    attr_reader pitch: Float
+
+    # The partials.
+    attr_reader partials: Array[Partial]
+
+    # How long the lowest partial rings, to 1/e, in seconds.
+    attr_reader ring: Float
+
+    # How far apart each pair is, in hertz, before its index is added.
+    attr_reader beat: Float
+
+    # How much faster each higher partial dies.
+    attr_reader spread: Float
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # The level at +time+.
+    def level: (Float time) -> Float
+
+    private def struck: (Float time) -> Float
+
+    private def strikes: () -> Array[Strike]
+  end
+
+  # One partial of struck metal.
+  class Strike
+    # The partial +partial+, the +index+th, of +metal+.
+    def initialize: (Metal metal, Partial partial, Integer index) -> void
+
+    # The level at +time+:
+    # <tt>(pair * 0.5 * level) * e ** (-time / tau)</tt>.
+    def at: (Float time) -> Float
+
+    private def loud: (Float time) -> Float
+
+    private def pair: (Float time) -> Float
+
+    private def twin: () -> Float
+
+    private def tau: () -> Float
+
+    @metal: Metal
+
+    @frequency: Float
+
+    @level: Float
+
+    @index: Integer
+  end
+end

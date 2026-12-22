@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A sound being rendered: how many samples long it is, and its level at
+  # each. A caller asks for each level once, in order from 0, since a voice
+  # may draw from its take or keep state, such as a filter's, from one
+  # sample to the next.
+  class Voice < Data
+    # A voice +size+ samples long, whose level at an index +level+ gives.
+    def self.new: (size: Integer, level: _Level) -> instance
+
+    # The number of samples.
+    attr_reader size: Integer
+
+    # Gives the level at an index.
+    attr_reader level: _Level
+
+    # The levels from the first sample on, as many as the voice has, or
+    # +limit+ when that is fewer.
+    def levels: (?Integer limit) -> Array[Float]
+  end
+end

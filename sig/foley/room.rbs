@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A small room's reverb: Freeverb's combs and allpasses, scaled down, in
+  # two channels, the right's delays +spread+ samples longer than the
+  # left's, for width. It answers a sound with the room alone, which you
+  # play beside the dry sound.
+  class Room < Data
+    # The combs' delays, in samples.
+    COMBS: Array[Integer]
+
+    # The allpasses' delays, in samples.
+    ALLPASSES: Array[Integer]
+
+    # A room whose combs feed back +feedback+ and damp +damping+, whose
+    # answer runs +tail+ seconds past the sound, at +level+.
+    def self.new: (feedback: Float, damping: Float, spread: Integer, tail: Float, level: Float) -> instance
+
+    # How much of each comb's echo comes round again.
+    attr_reader feedback: Float
+
+    # How much of the highs each echo loses, from 0 to 1.
+    attr_reader damping: Float
+
+    # How many samples longer the right's delays are.
+    attr_reader spread: Integer
+
+    # How long the answer runs past the sound, in seconds.
+    attr_reader tail: Float
+
+    # How loud the answer is.
+    attr_reader level: Float
+
+    # The room's answer to +clip+, left and right, rendered in +take+.
+    def apply: (Clip clip, Take take) -> Array[Clip]
+
+    # What each echo keeps of its highs: <tt>1 - damping</tt>.
+    def kept: () -> Float
+
+    private def padded: (Clip clip, Take take) -> Array[Float]
+
+    private def answer: (Array[Float] levels, Integer offset) -> Clip
+  end
+
+  # One channel of a Room.
+  class Reverberator
+    # The delays +delays+, each +spread+ samples longer.
+    def self.lengths: (Array[Integer] delays, Integer spread) -> Array[Integer]
+
+    # A channel of +room+ whose delays are +spread+ samples longer.
+    def initialize: (Room room, Integer spread) -> void
+
+    # The answer to +input+, the next level: the combs' echoes summed, a
+    # quarter of them, through each allpass in turn.
+    def call: (Float input) -> Float
+
+    private def combed: (Float input) -> Float
+
+    @combs: Array[Comb]
+
+    @allpasses: Array[Allpass]
+  end
+
+  # A delay line: what was written a fixed number of samples ago.
+  class Delay
+    # A silent delay of +size+ samples.
+    def initialize: (Integer size) -> void
+
+    # What was written +size+ samples ago.
+    def read: () -> Float
+
+    # Writes +level+, and moves on a sample.
+    def write: (Float level) -> Integer
+
+    @buffer: Array[Float]
+
+    @index: Integer
+  end
+
+  # A feedback comb filter, damped.
+  class Comb
+    # A comb of +size+ samples, with +room+'s feedback and damping.
+    def initialize: (Integer size, Room room) -> void
+
+    # The echo for +input+, the next level.
+    def call: (Float input) -> Float
+
+    private def damped: (Float echo) -> Float
+
+    @delay: Delay
+
+    @store: Float
+
+    @room: Room
+  end
+
+  # An allpass filter, which smears a sound in time.
+  class Allpass
+    # An allpass of +size+ samples.
+    def initialize: (Integer size) -> void
+
+    # The output for +input+, the next level.
+    def call: (Float input) -> Float
+
+    @delay: Delay
+  end
+end

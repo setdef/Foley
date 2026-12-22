@@ -1,0 +1,1778 @@
+[
+  {
+    "name": "pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 360,
+        "to": 980,
+        "start": 0.0,
+        "length": 0.12,
+        "attack": 0.004,
+        "volume": 1.0
+      },
+      {
+        "wave": "sine",
+        "from": 720,
+        "to": 1960,
+        "start": 0.0,
+        "length": 0.07,
+        "attack": 0.004,
+        "volume": 0.25
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.012,
+        "attack": 0.001,
+        "volume": 0.25
+      }
+    ],
+    "size": 5292,
+    "sha256": {
+      "arm64-darwin": "be20ac41bac63946f9a9d371ac9b9e6be7cbe66ffa1313d8e29e2b93a61b3377",
+      "x86_64-linux": "2f5da2de575e1562fe230394a7aaa0ff038ea0db137c160973fec865ab44f363",
+      "x64-mingw": "a5808402bad44210821662d19aafc18262cba75dc4b09a98eee86f20f0b897a4"
+    }
+  },
+  {
+    "name": "bonus",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 880.0,
+        "to": 880.0,
+        "start": 0.0,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.7
+      },
+      {
+        "wave": "sine",
+        "from": 1760.0,
+        "to": 1760.0,
+        "start": 0.0,
+        "length": 0.14,
+        "attack": 0.004,
+        "volume": 0.18
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.06,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.7
+      },
+      {
+        "wave": "sine",
+        "from": 2637.02,
+        "to": 2637.02,
+        "start": 0.06,
+        "length": 0.14,
+        "attack": 0.004,
+        "volume": 0.18
+      },
+      {
+        "wave": "sine",
+        "from": 1760.0,
+        "to": 1760.0,
+        "start": 0.12,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.7
+      },
+      {
+        "wave": "sine",
+        "from": 3520.0,
+        "to": 3520.0,
+        "start": 0.12,
+        "length": 0.14,
+        "attack": 0.004,
+        "volume": 0.18
+      }
+    ],
+    "size": 14994,
+    "sha256": {
+      "arm64-darwin": "52c37207fcf7d5c359c6a3911ff2a49b98f1b91ce2f1ca64e34522960b276eaf",
+      "x86_64-linux": "110477df6cc1a2d990edb23c2d37202e4a110de7259365cd8b2e8126038abe3f",
+      "x64-mingw": "3ad75c8671a09ad41cb6a9d900301b3fa160f9d4b2e1162052983d9e60a8671f"
+    }
+  },
+  {
+    "name": "bonus_pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 360,
+        "to": 980,
+        "start": 0.0,
+        "length": 0.12,
+        "attack": 0.004,
+        "volume": 1.0
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.012,
+        "attack": 0.001,
+        "volume": 0.25
+      },
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "08d565e56cc6faf3efac54cb0f66a8993d338825703b59645dbfe9a5fb17b39a",
+      "x86_64-linux": "35a8b03f85f802c6309e391539ed349b9c2cfed29e669291838bb27241337925",
+      "x64-mingw": "f60ab52d127825689c05f40af4590e6cc18c49c8d429b06d3b90a5e846c51db0"
+    }
+  },
+  {
+    "name": "bonk",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 210,
+        "to": 92,
+        "start": 0.0,
+        "length": 0.26,
+        "attack": 0.004,
+        "volume": 1.0
+      },
+      {
+        "wave": "square",
+        "from": 105,
+        "to": 70,
+        "start": 0.0,
+        "length": 0.16,
+        "attack": 0.004,
+        "volume": 0.35
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.03,
+        "attack": 0.001,
+        "volume": 0.4
+      }
+    ],
+    "size": 11466,
+    "sha256": {
+      "arm64-darwin": "454fcaaf371be14fde30af96d6494528173f8cd094025fe3dee2767e51fbd533",
+      "x86_64-linux": "27431c58f4d7ad26eca7b31be70156604f65631d43cc72268db454cfa349748d",
+      "x64-mingw": "27431c58f4d7ad26eca7b31be70156604f65631d43cc72268db454cfa349748d"
+    }
+  },
+  {
+    "name": "tick",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 1760,
+        "to": 1500,
+        "start": 0.0,
+        "length": 0.05,
+        "attack": 0.001,
+        "volume": 1.0
+      },
+      {
+        "wave": "triangle",
+        "from": 880,
+        "to": 880,
+        "start": 0.0,
+        "length": 0.03,
+        "attack": 0.001,
+        "volume": 0.4
+      }
+    ],
+    "size": 2205,
+    "sha256": {
+      "arm64-darwin": "8c278f844f3f5731ea490f6f0f8e1b55bf70e57230d6306777dd841c2b8680a2",
+      "x86_64-linux": "93e4f710cd61bfa18345d6f046d9791f7c53d48e046c0f9e61cda7d69ba7c86f",
+      "x64-mingw": "f25e72674af4eb8d8e26ae567d799b7c14ad2fba7a4a8c4c6f1d6e46d5447664"
+    }
+  },
+  {
+    "name": "start",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 523.25,
+        "to": 523.25,
+        "start": 0.0,
+        "length": 0.12,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.07,
+        "length": 0.12,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "triangle",
+        "from": 783.99,
+        "to": 783.99,
+        "start": 0.14,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.9
+      },
+      {
+        "wave": "sine",
+        "from": 1567.98,
+        "to": 1567.98,
+        "start": 0.14,
+        "length": 0.2,
+        "attack": 0.004,
+        "volume": 0.2
+      }
+    ],
+    "size": 15876,
+    "sha256": {
+      "arm64-darwin": "5520e1980739c515a688c62a98580640f40fc95d9c8a321b87a726e305f0487c",
+      "x86_64-linux": "f4984c854250aefa2b142f0ee526ef262d160432d04f56b1605999cf040e96f7",
+      "x64-mingw": "2c259e6bb66801cb82b7493fd7a3995ba7a0c71975b668cec98dff8ebf41edf9"
+    }
+  },
+  {
+    "name": "game_over",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 587.33,
+        "to": 587.33,
+        "start": 0.0,
+        "length": 0.16,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "triangle",
+        "from": 440.0,
+        "to": 440.0,
+        "start": 0.13,
+        "length": 0.18,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "triangle",
+        "from": 349.23,
+        "to": 349.23,
+        "start": 0.28,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.9
+      }
+    ],
+    "size": 29989,
+    "sha256": {
+      "arm64-darwin": "40f2840eb6b988811d1dee075f3c2448b66fa393156d1c05a4de391b60669790",
+      "x86_64-linux": "40f2840eb6b988811d1dee075f3c2448b66fa393156d1c05a4de391b60669790",
+      "x64-mingw": "40f2840eb6b988811d1dee075f3c2448b66fa393156d1c05a4de391b60669790"
+    }
+  },
+  {
+    "name": "new_score_record",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 523.25,
+        "to": 523.25,
+        "start": 0.0,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "sine",
+        "from": 1046.5,
+        "to": 1046.5,
+        "start": 0.0,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.25
+      },
+      {
+        "wave": "sine",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.08,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "sine",
+        "from": 1318.5,
+        "to": 1318.5,
+        "start": 0.08,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.25
+      },
+      {
+        "wave": "sine",
+        "from": 783.99,
+        "to": 783.99,
+        "start": 0.16,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "sine",
+        "from": 1567.98,
+        "to": 1567.98,
+        "start": 0.16,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.25
+      },
+      {
+        "wave": "sine",
+        "from": 1046.5,
+        "to": 1046.5,
+        "start": 0.24,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "sine",
+        "from": 2093.0,
+        "to": 2093.0,
+        "start": 0.24,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.25
+      },
+      {
+        "wave": "sine",
+        "from": 2093,
+        "to": 2093,
+        "start": 0.34,
+        "length": 0.5,
+        "attack": 0.004,
+        "volume": 0.3
+      }
+    ],
+    "size": 37044,
+    "sha256": {
+      "arm64-darwin": "b9ed3f51d17e42b92cb12f747c2d989c82f00579f177c7d80c8e2ffd19afafda",
+      "x86_64-linux": "d01d4375c1acd17124a492f7b03ce4ee1615a07b68fa832417ce6003545f1aa7",
+      "x64-mingw": "dd0a9dcc0e4b5632a268a0fa65eac36c57c887300e2bb2302edf05f46a1b0b8e"
+    }
+  },
+  {
+    "name": "ghost/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "ghost/pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 520,
+        "to": 190,
+        "start": 0.0,
+        "length": 0.34,
+        "attack": 0.02,
+        "volume": 0.9
+      },
+      {
+        "wave": "triangle",
+        "from": 780,
+        "to": 280,
+        "start": 0.0,
+        "length": 0.22,
+        "attack": 0.03,
+        "volume": 0.3
+      }
+    ],
+    "size": 14995,
+    "sha256": {
+      "arm64-darwin": "aff79e13982f7a72530dc30b8c3e501ff7ff180e2de3b634e1aafd0af6776f87",
+      "x86_64-linux": "5de6b8be220ed4317600ad7db50e9e5d8d439e9a238a8405d4b19bba5c704d1f",
+      "x64-mingw": "17c6b0bbccada569a299227a0480a7f4a66fda40e99f7810098709b791efb170"
+    }
+  },
+  {
+    "name": "ghost/bonk",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 220,
+        "to": 120,
+        "start": 0.0,
+        "length": 0.5,
+        "attack": 0.04,
+        "volume": 0.9
+      },
+      {
+        "wave": "triangle",
+        "from": 110,
+        "to": 90,
+        "start": 0.0,
+        "length": 0.5,
+        "attack": 0.05,
+        "volume": 0.5
+      }
+    ],
+    "size": 22050,
+    "sha256": {
+      "arm64-darwin": "000d725e8bd6121c551899c47c4a59e78bb31b30f99f7a7d46e9386d9a6ed7f4",
+      "x86_64-linux": "ee85735c6142c8dee68d3e994064ce17f0e42a7aa5ac9bcd08ea996a1ebaa4c7",
+      "x64-mingw": "20f594a79d892fd171cf0d21dc18f23437255c8b1de8ade0f910ae66f86bd30d"
+    }
+  },
+  {
+    "name": "jack_o_lantern/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "jack_o_lantern/pop",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.09,
+        "attack": 0.002,
+        "volume": 0.45
+      },
+      {
+        "wave": "triangle",
+        "from": 240,
+        "to": 110,
+        "start": 0.0,
+        "length": 0.16,
+        "attack": 0.004,
+        "volume": 0.9
+      }
+    ],
+    "size": 7056,
+    "sha256": {
+      "arm64-darwin": "6a039ba448d222a665430a3cacb908f914b4055d93d80a4292cd3e7e63b85e8e",
+      "x86_64-linux": "6a039ba448d222a665430a3cacb908f914b4055d93d80a4292cd3e7e63b85e8e",
+      "x64-mingw": "6a039ba448d222a665430a3cacb908f914b4055d93d80a4292cd3e7e63b85e8e"
+    }
+  },
+  {
+    "name": "jack_o_lantern/bonk",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 95,
+        "to": 60,
+        "start": 0.0,
+        "length": 0.32,
+        "attack": 0.004,
+        "volume": 1.0
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.05,
+        "attack": 0.004,
+        "volume": 0.4
+      }
+    ],
+    "size": 14112,
+    "sha256": {
+      "arm64-darwin": "96f1cefc51e23e1a098e25aa06550c36d059d69b9e15fb7db5bf5a5a4f413313",
+      "x86_64-linux": "d1e5cb47335506d23230233e754571400daf34d84917dd1d07e355d73f4b3924",
+      "x64-mingw": "04b3ac21225956843c9641c676c39e89ec0a2611adcb89e8b8ef75629e3d9416"
+    }
+  },
+  {
+    "name": "awake/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "awake/pop",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.03,
+        "attack": 0.001,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 880,
+        "to": 300,
+        "start": 0.0,
+        "length": 0.09,
+        "attack": 0.004,
+        "volume": 0.6
+      }
+    ],
+    "size": 3969,
+    "sha256": {
+      "arm64-darwin": "06ce1c692ffe9cd92c6f264e9662b806fe2301a35d290714f13fb095d8feb09c",
+      "x86_64-linux": "7657dbc0696d57cf03b17e641566db2e2164dcc0ce8b578726aeec1c41fdc53e",
+      "x64-mingw": "a6fbae28c66f8c2e883ef4a8ddb73aa15fd683c17c62a99a4acdfb10d438a8c4"
+    }
+  },
+  {
+    "name": "awake/bonk",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.2,
+        "attack": 0.04,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 90,
+        "to": 70,
+        "start": 0.0,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.6
+      }
+    ],
+    "size": 11025,
+    "sha256": {
+      "arm64-darwin": "1d0c117eb6c27d8d4f8f9b1123c492f0b68f9119779aef9090ce0e3afbca70f7",
+      "x86_64-linux": "1d0c117eb6c27d8d4f8f9b1123c492f0b68f9119779aef9090ce0e3afbca70f7",
+      "x64-mingw": "1d0c117eb6c27d8d4f8f9b1123c492f0b68f9119779aef9090ce0e3afbca70f7"
+    }
+  },
+  {
+    "name": "eclipse/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "eclipse/pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 330,
+        "to": 330,
+        "start": 0.0,
+        "length": 0.5,
+        "attack": 0.004,
+        "volume": 0.9
+      },
+      {
+        "wave": "sine",
+        "from": 660,
+        "to": 660,
+        "start": 0.0,
+        "length": 0.25,
+        "attack": 0.004,
+        "volume": 0.3
+      }
+    ],
+    "size": 22050,
+    "sha256": {
+      "arm64-darwin": "010543e66ba6c39a9b6944eb151f40aed5970ef9e722955d8354177c974c0f69",
+      "x86_64-linux": "2edda827f2ec35fa8a16cd98febcec611486c2192a08d04ceb971a007d5a8889",
+      "x64-mingw": "9557005590cb2552201f6448b105c9fdc71cff84e73c2dea7f857931b11a3a52"
+    }
+  },
+  {
+    "name": "eclipse/bonk",
+    "notes": [
+      {
+        "wave": "square",
+        "from": 180,
+        "to": 95,
+        "start": 0.0,
+        "length": 0.24,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 10584,
+    "sha256": {
+      "arm64-darwin": "5530297747e1afd2c0a1b41ca9bc53420457dd8abb009bbf54b68e07f5c323f4",
+      "x86_64-linux": "5530297747e1afd2c0a1b41ca9bc53420457dd8abb009bbf54b68e07f5c323f4",
+      "x64-mingw": "5530297747e1afd2c0a1b41ca9bc53420457dd8abb009bbf54b68e07f5c323f4"
+    }
+  },
+  {
+    "name": "ornament/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "ornament/pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 523,
+        "to": 523,
+        "start": 0.0,
+        "length": 0.26,
+        "attack": 0.001,
+        "volume": 0.55
+      },
+      {
+        "wave": "sine",
+        "from": 784,
+        "to": 784,
+        "start": 0.0,
+        "length": 0.14,
+        "attack": 0.001,
+        "volume": 0.25
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.05,
+        "attack": 0.001,
+        "volume": 0.35
+      },
+      {
+        "wave": "sine",
+        "from": 831,
+        "to": 831,
+        "start": 0.05,
+        "length": 0.06,
+        "attack": 0.001,
+        "volume": 0.18
+      },
+      {
+        "wave": "sine",
+        "from": 1047,
+        "to": 1047,
+        "start": 0.09,
+        "length": 0.05,
+        "attack": 0.001,
+        "volume": 0.14
+      },
+      {
+        "wave": "sine",
+        "from": 698,
+        "to": 698,
+        "start": 0.13,
+        "length": 0.07,
+        "attack": 0.001,
+        "volume": 0.12
+      }
+    ],
+    "size": 11466,
+    "sha256": {
+      "arm64-darwin": "9c97dfcf7ca011af109df277f82ded499b7848c9f15f60b8c74822d2077ecf69",
+      "x86_64-linux": "0c051f10ee6618892a19c0a1e668df85e2665915208037cfd34fde89877dad86",
+      "x64-mingw": "768bbde089fa62bda6f69e4366c0d780a4e63f0770b30a61f26aef0cec8d7841"
+    }
+  },
+  {
+    "name": "ornament/bonk",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.09,
+        "attack": 0.002,
+        "volume": 0.45
+      },
+      {
+        "wave": "triangle",
+        "from": 170,
+        "to": 90,
+        "start": 0.0,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.9
+      }
+    ],
+    "size": 9702,
+    "sha256": {
+      "arm64-darwin": "9dde6d6cd8eff8c344e58143e3bf7ba7f05a5ffcb551ee0fc38aaeee76da8423",
+      "x86_64-linux": "9dde6d6cd8eff8c344e58143e3bf7ba7f05a5ffcb551ee0fc38aaeee76da8423",
+      "x64-mingw": "88766507d465578bd7f202f20549fe630bdd6402a7ab9c2d722e6cf3db92584c"
+    }
+  },
+  {
+    "name": "santa/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "santa/pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 523,
+        "to": 523,
+        "start": 0.0,
+        "length": 0.12,
+        "attack": 0.001,
+        "volume": 0.45
+      },
+      {
+        "wave": "sine",
+        "from": 698,
+        "to": 698,
+        "start": 0.03,
+        "length": 0.1,
+        "attack": 0.001,
+        "volume": 0.35
+      },
+      {
+        "wave": "sine",
+        "from": 622,
+        "to": 622,
+        "start": 0.06,
+        "length": 0.14,
+        "attack": 0.001,
+        "volume": 0.35
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.1,
+        "attack": 0.002,
+        "volume": 0.12
+      },
+      {
+        "wave": "sine",
+        "from": 1047,
+        "to": 1047,
+        "start": 0.06,
+        "length": 0.05,
+        "attack": 0.001,
+        "volume": 0.1
+      }
+    ],
+    "size": 8820,
+    "sha256": {
+      "arm64-darwin": "4f63c64e371460880176482fb53cb268ef53f6bcd0dff3d8d7e7f749f97e989c",
+      "x86_64-linux": "bcf418f84d2f0f86357aeef920a18a1e4ba947178920a6f30d692c7748df0a8c",
+      "x64-mingw": "d4391caeaaec8ce220946ab926286db9971c0dc561982487b6ebb7850c0e42dc"
+    }
+  },
+  {
+    "name": "santa/bonk",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 130,
+        "to": 98,
+        "start": 0.0,
+        "length": 0.32,
+        "attack": 0.03,
+        "volume": 0.9
+      },
+      {
+        "wave": "sine",
+        "from": 196,
+        "to": 147,
+        "start": 0.0,
+        "length": 0.3,
+        "attack": 0.03,
+        "volume": 0.4
+      }
+    ],
+    "size": 14112,
+    "sha256": {
+      "arm64-darwin": "bf5f912c1b22e0ca0a330c0e5bba247efff6a1d7979338e3df13a9f69d1c2b30",
+      "x86_64-linux": "824b06cd32e25f33fa9f021ac4f53686496eac8a45c8f8d74d047df4a1555fde",
+      "x64-mingw": "e336375dc19004aba1db6a607c99e63a331ad1e38dc57459d16fca0935758b15"
+    }
+  },
+  {
+    "name": "snowman/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "snowman/pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 400,
+        "to": 210,
+        "start": 0.0,
+        "length": 0.14,
+        "attack": 0.004,
+        "volume": 0.8
+      },
+      {
+        "wave": "sine",
+        "from": 200,
+        "to": 175,
+        "start": 0.0,
+        "length": 0.16,
+        "attack": 0.006,
+        "volume": 0.5
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.04,
+        "attack": 0.012,
+        "volume": 0.1
+      }
+    ],
+    "size": 7056,
+    "sha256": {
+      "arm64-darwin": "6644f4fa914e02e103a60fb878c7e561f4a4a4e99a2e7fd206ac3551ce0cdd56",
+      "x86_64-linux": "bcc5776ba99a759fa4fca62dcac635ebae14301e49f564dbf10aab40cbb95e92",
+      "x64-mingw": "641746989c8e1c672f6a6372d4502c199211d09376530e39541bf40374011feb"
+    }
+  },
+  {
+    "name": "snowman/bonk",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 110,
+        "to": 70,
+        "start": 0.0,
+        "length": 0.36,
+        "attack": 0.02,
+        "volume": 0.9
+      },
+      {
+        "wave": "triangle",
+        "from": 220,
+        "to": 140,
+        "start": 0.0,
+        "length": 0.2,
+        "attack": 0.02,
+        "volume": 0.25
+      }
+    ],
+    "size": 15876,
+    "sha256": {
+      "arm64-darwin": "5cb91e6e749dd08b311f91861523193331c1e7a66e62d69429dfa7c42e47e6c4",
+      "x86_64-linux": "2a6522991a9868763646ef8c9a088a71ac25f0d9df714e72d8da4de4ebf4b812",
+      "x64-mingw": "d9a8c82293c61697d3760ec4b42349deaed4d0a87f31f46ee4591203ee01826b"
+    }
+  },
+  {
+    "name": "peppermint/bonus_pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 587.33,
+        "to": 587.33,
+        "start": 0.04,
+        "length": 0.45,
+        "attack": 0.002,
+        "volume": 0.6
+      },
+      {
+        "wave": "sine",
+        "from": 1174.66,
+        "to": 1174.66,
+        "start": 0.04,
+        "length": 0.12,
+        "attack": 0.001,
+        "volume": 0.1
+      },
+      {
+        "wave": "sine",
+        "from": 880.0,
+        "to": 880.0,
+        "start": 0.07,
+        "length": 0.45,
+        "attack": 0.002,
+        "volume": 0.52
+      },
+      {
+        "wave": "sine",
+        "from": 1760.0,
+        "to": 1760.0,
+        "start": 0.07,
+        "length": 0.12,
+        "attack": 0.001,
+        "volume": 0.1
+      },
+      {
+        "wave": "sine",
+        "from": 1174.66,
+        "to": 1174.66,
+        "start": 0.1,
+        "length": 0.45,
+        "attack": 0.002,
+        "volume": 0.43999999999999995
+      },
+      {
+        "wave": "sine",
+        "from": 2349.32,
+        "to": 2349.32,
+        "start": 0.1,
+        "length": 0.12,
+        "attack": 0.001,
+        "volume": 0.1
+      },
+      {
+        "wave": "sine",
+        "from": 1479.98,
+        "to": 1479.98,
+        "start": 0.13,
+        "length": 0.45,
+        "attack": 0.002,
+        "volume": 0.36
+      },
+      {
+        "wave": "sine",
+        "from": 2959.96,
+        "to": 2959.96,
+        "start": 0.13,
+        "length": 0.12,
+        "attack": 0.001,
+        "volume": 0.1
+      }
+    ],
+    "size": 25579,
+    "sha256": {
+      "arm64-darwin": "b5c7441482fff333ea434b265d5dea7b99d1264dbc8ba41314b2c384f735f435",
+      "x86_64-linux": "3849d953f603f2cc25d75103edaa73179b93aadf59b36e54c9bc2eaf5327f63b",
+      "x64-mingw": "88a101b46228b147a659eb52bd137a1920ce46c197bc444a23ac16a0aa13cd30"
+    }
+  },
+  {
+    "name": "peppermint/pop",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.012,
+        "attack": 0.0005,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 300,
+        "to": 150,
+        "start": 0.0,
+        "length": 0.09,
+        "attack": 0.002,
+        "volume": 0.55
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.011,
+        "length": 0.006,
+        "attack": 0.0005,
+        "volume": 0.28
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.027,
+        "length": 0.009,
+        "attack": 0.0005,
+        "volume": 0.2
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.034,
+        "length": 0.005,
+        "attack": 0.0005,
+        "volume": 0.14
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.058,
+        "length": 0.007,
+        "attack": 0.0005,
+        "volume": 0.09
+      },
+      {
+        "wave": "sine",
+        "from": 784,
+        "to": 740,
+        "start": 0.0,
+        "length": 0.05,
+        "attack": 0.001,
+        "volume": 0.12
+      }
+    ],
+    "size": 3969,
+    "sha256": {
+      "arm64-darwin": "5cd9621460c9019307106a2107256ceed5c1c388dcf080d705e6dfd0f8fd6eb7",
+      "x86_64-linux": "e747581f4a13789f76047ccab5a59604e9e11154388f3d2d5c45f444aa2c7bef",
+      "x64-mingw": "936eaa9aa8cb944ddc68a3dd422fc6fd9948cf5b1dd1dc83a84076708fcabed6"
+    }
+  },
+  {
+    "name": "peppermint/bonk",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 196,
+        "to": 165,
+        "start": 0.0,
+        "length": 0.24,
+        "attack": 0.002,
+        "volume": 0.85
+      },
+      {
+        "wave": "sine",
+        "from": 498,
+        "to": 470,
+        "start": 0.0,
+        "length": 0.08,
+        "attack": 0.001,
+        "volume": 0.3
+      },
+      {
+        "wave": "triangle",
+        "from": 98,
+        "to": 82,
+        "start": 0.0,
+        "length": 0.2,
+        "attack": 0.004,
+        "volume": 0.4
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.006,
+        "attack": 0.0005,
+        "volume": 0.3
+      }
+    ],
+    "size": 10584,
+    "sha256": {
+      "arm64-darwin": "e01bc7ac589b1c740e3ee5f403a26ff08a0dcc5aa46d2b6ddfed69e714b1d5c5",
+      "x86_64-linux": "5bdc2a18ae8842458c53abdea5960cec64ca1f4a3689050c89585c09d78b23b2",
+      "x64-mingw": "faa87ae17070aaf55709fb600d6358c4e7d7d0a0a60eadcbfa04a79e372aa2bf"
+    }
+  },
+  {
+    "name": "peppermint/bonus",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 1174.66,
+        "to": 1174.66,
+        "start": 0.0,
+        "length": 0.3,
+        "attack": 0.002,
+        "volume": 0.6
+      },
+      {
+        "wave": "sine",
+        "from": 2349.32,
+        "to": 2349.32,
+        "start": 0.0,
+        "length": 0.1,
+        "attack": 0.001,
+        "volume": 0.12
+      },
+      {
+        "wave": "sine",
+        "from": 880.0,
+        "to": 880.0,
+        "start": 0.07,
+        "length": 0.3,
+        "attack": 0.002,
+        "volume": 0.6
+      },
+      {
+        "wave": "sine",
+        "from": 1760.0,
+        "to": 1760.0,
+        "start": 0.07,
+        "length": 0.1,
+        "attack": 0.001,
+        "volume": 0.12
+      },
+      {
+        "wave": "sine",
+        "from": 1174.66,
+        "to": 1174.66,
+        "start": 0.14,
+        "length": 0.3,
+        "attack": 0.002,
+        "volume": 0.6
+      },
+      {
+        "wave": "sine",
+        "from": 2349.32,
+        "to": 2349.32,
+        "start": 0.14,
+        "length": 0.1,
+        "attack": 0.001,
+        "volume": 0.12
+      },
+      {
+        "wave": "sine",
+        "from": 1479.98,
+        "to": 1479.98,
+        "start": 0.21000000000000002,
+        "length": 0.3,
+        "attack": 0.002,
+        "volume": 0.6
+      },
+      {
+        "wave": "sine",
+        "from": 2959.96,
+        "to": 2959.96,
+        "start": 0.21000000000000002,
+        "length": 0.1,
+        "attack": 0.001,
+        "volume": 0.12
+      }
+    ],
+    "size": 22491,
+    "sha256": {
+      "arm64-darwin": "b60f9ff1c2f2621b44d906fe3e3831858e7e122743cffe48f416f7e0020387ba",
+      "x86_64-linux": "2c5c744f9273994001b169d94a8714a5ec5b16dbd41fcdd2cb8a98597aed6bf7",
+      "x64-mingw": "2e8e1f927c27f9c75fdb74986961c918e9e2aab7f98e54d24bb104965edbc9aa"
+    }
+  },
+  {
+    "name": "gingerbread/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "gingerbread/pop",
+    "notes": [
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.008,
+        "attack": 0.0005,
+        "volume": 0.25
+      },
+      {
+        "wave": "sine",
+        "from": 555,
+        "to": 664,
+        "start": 0.0,
+        "length": 0.06,
+        "attack": 0.003,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 277,
+        "to": 332,
+        "start": 0.0,
+        "length": 0.06,
+        "attack": 0.003,
+        "volume": 0.2
+      },
+      {
+        "wave": "sine",
+        "from": 832,
+        "to": 832,
+        "start": 0.05,
+        "length": 0.045,
+        "attack": 0.002,
+        "volume": 0.25
+      }
+    ],
+    "size": 4190,
+    "sha256": {
+      "arm64-darwin": "c6e9c0a5ced872402b9936d716933a93087b9fa6376dfa798714d4527a08f79b",
+      "x86_64-linux": "0e78e7b99c031acd6748c2e5db63eff3c94757e2b6c1dddde3a72f3480e2ff1f",
+      "x64-mingw": "1bc022bd2773331597b7a9783474192deec7460ec7649e01fd72bd3a0cefcb67"
+    }
+  },
+  {
+    "name": "gingerbread/bonk",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 140,
+        "to": 90,
+        "start": 0.0,
+        "length": 0.24,
+        "attack": 0.01,
+        "volume": 0.9
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.04,
+        "attack": 0.002,
+        "volume": 0.2
+      }
+    ],
+    "size": 10584,
+    "sha256": {
+      "arm64-darwin": "e93a920d5f6f89018916408b2e0c320eaf4b3457e87b5a5b23a2ff60178128bb",
+      "x86_64-linux": "e93a920d5f6f89018916408b2e0c320eaf4b3457e87b5a5b23a2ff60178128bb",
+      "x64-mingw": "56d2a2f5ebb7a9a4985421a2de08411c9c7e6e996b264227c8c854dbd5661325"
+    }
+  },
+  {
+    "name": "pumpkin_pie/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "pumpkin_pie/pop",
+    "notes": [
+      {
+        "wave": "sine",
+        "from": 340,
+        "to": 200,
+        "start": 0.0,
+        "length": 0.15,
+        "attack": 0.003,
+        "volume": 0.9
+      },
+      {
+        "wave": "sine",
+        "from": 680,
+        "to": 400,
+        "start": 0.0,
+        "length": 0.08,
+        "attack": 0.003,
+        "volume": 0.25
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.015,
+        "attack": 0.001,
+        "volume": 0.12
+      }
+    ],
+    "size": 6615,
+    "sha256": {
+      "arm64-darwin": "36a2e9001909249f84a38d816ece674999237fc3fad4d03e0c9167427de43bf9",
+      "x86_64-linux": "1dd2d4038bb92c158a86f1831089d49a627b3eae301ba269a5876b2900a13c01",
+      "x64-mingw": "6045145851e86195b97ab8e7092b11bf5fdf2b42a8aec3fc4b97563efd1c52e3"
+    }
+  },
+  {
+    "name": "pumpkin_pie/bonk",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 150,
+        "to": 80,
+        "start": 0.0,
+        "length": 0.24,
+        "attack": 0.004,
+        "volume": 1.0
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.06,
+        "attack": 0.002,
+        "volume": 0.45
+      }
+    ],
+    "size": 10584,
+    "sha256": {
+      "arm64-darwin": "7a048f1507dfc30e5975353e0b5215f1dcb3382b92aa86608fe86b3a968233b9",
+      "x86_64-linux": "2dcce274f46eeaf0275904a787666429c5850d7102c8bee85170906e56e058da",
+      "x64-mingw": "2dcce274f46eeaf0275904a787666429c5850d7102c8bee85170906e56e058da"
+    }
+  },
+  {
+    "name": "turkey/bonus_pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 659.25,
+        "to": 659.25,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 987.77,
+        "to": 987.77,
+        "start": 0.05,
+        "length": 0.3,
+        "attack": 0.004,
+        "volume": 0.5
+      },
+      {
+        "wave": "sine",
+        "from": 1318.51,
+        "to": 1318.51,
+        "start": 0.05,
+        "length": 0.4,
+        "attack": 0.004,
+        "volume": 0.5
+      }
+    ],
+    "size": 19845,
+    "sha256": {
+      "arm64-darwin": "c236e62f4943470f36653bbaca75f0f7025b2a7c26b8695985809be2dbd893a4",
+      "x86_64-linux": "d02fb2e5b8f84d7890151722ffcfa28e5d6962541f2c9cf7f9c96db0e0265d85",
+      "x64-mingw": "30be661d093254004b96a90a56ddf560e0c41d934cbebdd73f90852b59c1b745"
+    }
+  },
+  {
+    "name": "turkey/pop",
+    "notes": [
+      {
+        "wave": "triangle",
+        "from": 521,
+        "to": 437,
+        "start": 0.0,
+        "length": 0.04,
+        "attack": 0.003,
+        "volume": 0.6
+      },
+      {
+        "wave": "triangle",
+        "from": 471,
+        "to": 370,
+        "start": 0.04,
+        "length": 0.04,
+        "attack": 0.003,
+        "volume": 0.55
+      },
+      {
+        "wave": "triangle",
+        "from": 505,
+        "to": 395,
+        "start": 0.08,
+        "length": 0.04,
+        "attack": 0.003,
+        "volume": 0.5
+      },
+      {
+        "wave": "triangle",
+        "from": 437,
+        "to": 320,
+        "start": 0.12,
+        "length": 0.06,
+        "attack": 0.003,
+        "volume": 0.45
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.03,
+        "attack": 0.002,
+        "volume": 0.15
+      }
+    ],
+    "size": 7938,
+    "sha256": {
+      "arm64-darwin": "5ab489ddf8b9eea3e0d900455800c3b9f424858db14e6f6ebf22c01c2b11758e",
+      "x86_64-linux": "5ab489ddf8b9eea3e0d900455800c3b9f424858db14e6f6ebf22c01c2b11758e",
+      "x64-mingw": "5ab489ddf8b9eea3e0d900455800c3b9f424858db14e6f6ebf22c01c2b11758e"
+    }
+  },
+  {
+    "name": "turkey/bonk",
+    "notes": [
+      {
+        "wave": "square",
+        "from": 220,
+        "to": 140,
+        "start": 0.0,
+        "length": 0.09,
+        "attack": 0.004,
+        "volume": 0.35
+      },
+      {
+        "wave": "triangle",
+        "from": 140,
+        "to": 80,
+        "start": 0.0,
+        "length": 0.22,
+        "attack": 0.004,
+        "volume": 0.9
+      },
+      {
+        "wave": "noise",
+        "from": 1,
+        "to": 1,
+        "start": 0.0,
+        "length": 0.05,
+        "attack": 0.002,
+        "volume": 0.35
+      }
+    ],
+    "size": 9702,
+    "sha256": {
+      "arm64-darwin": "17ad90b8343daacdfa156e054782c31b674a0a4ddabf87febe624d061bd6ff9a",
+      "x86_64-linux": "17ad90b8343daacdfa156e054782c31b674a0a4ddabf87febe624d061bd6ff9a",
+      "x64-mingw": "17ad90b8343daacdfa156e054782c31b674a0a4ddabf87febe624d061bd6ff9a"
+    }
+  }
+]

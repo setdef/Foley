@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A WAVE file of 16-bit PCM samples, in as many channels as it has clips.
+  class Wave
+    # The layout of the header, for Array#pack.
+    HEADER: String
+
+    # A file of +clips+ at +rate+ samples a second, their levels
+    # interleaved. With +peak+, in decibels below full scale, every level
+    # is scaled so that the loudest lands there; without it, a level of 1
+    # is full scale and a louder one clips.
+    def initialize: (Array[Clip] clips, rate: Integer, ?peak: Float | nil) -> void
+
+    # The file's contents, as binary.
+    def encoded: () -> String
+
+    private def pcm: () -> String
+
+    private def frames: () -> Array[Float]
+
+    private def gain: () -> Float
+
+    private def ceiling: () -> Float
+
+    private def header: (Integer bytes) -> String
+
+    @clips: Array[Clip]
+
+    @rate: Integer
+
+    @peak: Float | nil
+  end
+end

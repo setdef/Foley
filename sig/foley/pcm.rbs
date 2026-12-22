@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # Levels as 16-bit PCM samples, little-endian, as a WAVE file holds them.
+  class Pcm
+    # The sample a level of 1 becomes.
+    FULL_SCALE: Integer
+
+    # Samples of levels times +gain+, so that a level of <tt>1 / gain</tt>
+    # is full scale.
+    def initialize: (Float gain) -> void
+
+    # +levels+, each clamped to -1 to 1, scaled, and rounded, as bytes.
+    def pack: (Array[Float] levels) -> String
+
+    private def sample: (Float level) -> Integer
+
+    @scale: Float
+  end
+end

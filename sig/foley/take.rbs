@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # One rendering: a sample rate, and a stream of random numbers from a
+  # seed, from which every sound rendered in it draws, in the order it is
+  # rendered. Two takes with the same rate and seed, rendering the same
+  # sounds in the same order, give the same samples.
+  class Take
+    # A take at +rate+ samples a second, with the random numbers that
+    # +Random.new(seed)+ gives.
+    def initialize: (rate: Integer, seed: Integer) -> void
+
+    # Samples a second.
+    attr_reader rate: Integer
+
+    # The stream of random numbers. A random choice a caller makes from it,
+    # such as a pitch for a sound, comes between the draws of the sounds
+    # rendered before and after, so the same order gives the same samples.
+    attr_reader random: Random
+
+    # White noise: the next random number, from -1 up to 1, as
+    # <tt>(rand * 2) - 1</tt>.
+    def noise: () -> Float
+
+    # The time of the sample at +index+, in seconds.
+    def time: (Integer index) -> Float
+
+    # The sample nearest +seconds+, or the number of samples nearest to
+    # that long.
+    def round: (Float seconds) -> Integer
+
+    # The sample playing at +seconds+, or the number of whole samples that
+    # fit in that long.
+    def floor: (Float seconds) -> Integer
+
+    # The number of samples it takes to hold +seconds+.
+    def ceil: (Float seconds) -> Integer
+  end
+end

@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A biquad filter, as Robert Bristow-Johnson's Audio EQ Cookbook gives it:
+  # a lowpass, a highpass, or a bandpass at +pitch+ hertz, with a +q+ that
+  # sets how sharply it turns. The pitch is held between 20 Hz and 100 Hz
+  # below half the sample rate.
+  class Filter < Data
+    # The method of Tuning that gives each kind's numerators.
+    KINDS: Hash[Symbol, Symbol]
+
+    # A filter of +kind+ (+:lowpass+, +:highpass+, or +:bandpass+).
+    def self.new: (Symbol kind, Float pitch, Float q) -> instance
+                | (kind: Symbol, pitch: Float, q: Float) -> instance
+
+    # +:lowpass+, +:highpass+, or +:bandpass+.
+    attr_reader kind: Symbol
+
+    # Where it turns, or the middle of a bandpass, in hertz.
+    attr_reader pitch: Float
+
+    # How sharply it turns: 0.707 is flat; more is sharper.
+    attr_reader q: Float
+
+    # A running filter at +rate+ samples a second, silent so far.
+    def start: (Integer rate) -> Biquad
+
+    # The filter's gains at +rate+ samples a second. Raises KeyError for a
+    # kind it doesn't know.
+    def gains: (Integer rate) -> Gains
+  end
+end

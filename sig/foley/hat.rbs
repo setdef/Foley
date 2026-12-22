@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A closed hi-hat: hiss that dies away at +decay+ a second.
+  class Hat < Data
+    include Noisy
+
+    # A hat of +length+ seconds.
+    def self.new: (decay: Float, length: Float) -> instance
+
+    # How fast it dies away, a second.
+    attr_reader decay: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # The level at +time+, given +drawn+, the hiss there.
+    def level: (Float time, Float drawn) -> Float
+
+    # Hiss.
+    def source: () -> singleton(Hiss)
+  end
+end

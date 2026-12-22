@@ -1,0 +1,52 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A burst of white noise through a filter, as paper meeting paper: each
+  # draw, filtered, times an envelope that rises over +attack+ seconds and
+  # falls as <tt>e ** (-time / fall)</tt>, the two multiplied first.
+  class Burst < Data
+    # A burst of +length+ seconds.
+    def self.new: (filter: Filter, attack: Float, fall: Float, length: Float) -> instance
+
+    # The filter the noise goes through.
+    attr_reader filter: Filter
+
+    # How long it takes to rise, in seconds.
+    attr_reader attack: Float
+
+    # How long it takes to fall to 1/e, in seconds.
+    attr_reader fall: Float
+
+    # How long it lasts, in seconds.
+    attr_reader length: Float
+
+    # Renders the burst in +take+.
+    def voice: (Take take) -> Voice
+
+    # +level+, the filtered noise at +time+, shaped by the envelope.
+    def shape: (Float level, Float time) -> Float
+
+    private def envelope: (Float time) -> Float
+  end
+
+  # A puff of air: a Burst whose filtered noise is multiplied by its fall,
+  # then by its rise.
+  class Puff < Burst
+  end
+
+  # The levels of a Burst or a Puff.
+  class FilteredNoise
+    # The levels of +sound+, rendered in +take+.
+    def initialize: (Burst sound, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0.
+    def call: (Integer index) -> Float
+
+    @sound: Burst
+
+    @take: Take
+
+    @filter: Biquad
+  end
+end

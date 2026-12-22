@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2026 setdef
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+module Foley
+  # A sound with a +length+ in seconds and a +level+ at each time.
+  interface _Timed
+    # How long the sound lasts, in seconds.
+    def length: () -> Float
+
+    # The sound's level at +time+ seconds.
+    def level: (Float time) -> Float
+  end
+
+  # A sound with a +length+, whose level at each time takes a draw from
+  # its source of noise.
+  interface _Noisy
+    # How long the sound lasts, in seconds.
+    def length: () -> Float
+
+    # The sound's level at +time+ seconds, given +drawn+, the noise there.
+    def level: (Float time, Float drawn) -> Float
+
+    # The kind of noise it draws: WhiteNoise or Hiss.
+    def source: () -> (singleton(WhiteNoise) | singleton(Hiss))
+  end
+
+  # The levels of a sound whose level is a function of time.
+  class Clock
+    # The levels of +sound+, rendered in +take+.
+    def initialize: (_Timed sound, Take take) -> void
+
+    # The level at the sample +index+.
+    def call: (Integer index) -> Float
+
+    @sound: _Timed
+
+    @take: Take
+  end
+
+  # The levels of a sound whose level is a function of time and noise.
+  class NoisyClock
+    # The levels of +sound+, rendered in +take+, with noise of the kind
+    # the sound names, drawn from the take.
+    def initialize: (_Noisy sound, Take take) -> void
+
+    # The level at the sample +index+; each index in turn, from 0, since
+    # each draws the next noise.
+    def call: (Integer index) -> Float
+
+    @sound: _Noisy
+
+    @take: Take
+
+    @noise: WhiteNoise | Hiss
+  end
+
+  # An instrument whose level is a function of time: it lasts the
+  # nearest whole number of samples to its +length+, and its level at a
+  # sample is its +level+ at that sample's time.
+  module Timed : _Timed
+    # Renders the sound in +take+.
+    def voice: (Take take) -> Voice
+  end
+
+  # An instrument like a Timed one, whose level at each sample also takes
+  # the next draw of its noise.
+  module Noisy : _Noisy
+    # Renders the sound in +take+.
+    def voice: (Take take) -> Voice
+  end
+end
