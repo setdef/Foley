@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-22
+
 ### Added
 
 - `Foley::Take`: a sample rate and a seeded stream of random numbers, so that the same sounds, rendered in the same order, give the same samples.
@@ -19,3 +21,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `Foley::Filter`: the lowpass, highpass, and bandpass filters of Robert Bristow-Johnson's Audio EQ Cookbook.
 - `Foley::Room`: a stereo reverb.
 - `Foley::Master` and `Foley::Clip#mastered`: a fade in, a fade out, and a soft clip for a finished mix.
+
+[Unreleased]: https://github.com/setdef/Foley/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/setdef/Foley/releases/tag/v0.1.0
